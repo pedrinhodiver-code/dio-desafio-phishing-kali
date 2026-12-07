@@ -1,6 +1,7 @@
 # dio-desafio-phishing-kali
 
 
+
 # Desafio DIO - Phishing com Kali Linux
 
 ## Sobre o projeto
@@ -25,7 +26,7 @@ Projeto desenvolvido como atividade prática do desafio de Cibersegurança da DI
 
 Durante a atividade, foi utilizado o SEToolkit, no módulo Web Site Attack Vectors, com o método Credential Harvester.
 
-Na execução registrada, foi selecionado o modelo identificado pela ferramenta como Twitter e iniciado um serviço HTTP na porta 80.
+Na execução registrada, foi selecionado o modelo identificado pela ferramenta como Twitter (pois até o momento não tinha sido possível realizar a atividade com a clonagem do Facebook) e iniciado um serviço HTTP na porta 80.
 
 O terminal registrou uma conexão de um dispositivo da rede local e identificou campos de formulário enviados durante a interação.
 
@@ -46,10 +47,11 @@ Também reforçou a importância de verificar a autenticidade dos sites, utiliza
 
 ## Evidências
 
-As capturas de tela serão disponibilizadas na pasta `evidencias`, após a criação de login e senha fictícios.
+As capturas de tela serão disponibilizadas na pasta `evidencias`, todos os dados referente a login e senha são fictícios.
 
 ## Considerações finais
 
 A prática contribuiu para o desenvolvimento dos meus conhecimentos em Cibersegurança, Engenharia Social, análise de solicitações HTTP e documentação técnica.
 
 Atividade realizada para fins educacionais em ambiente de laboratório autorizado.
+ autorizado.
